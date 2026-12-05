@@ -1,0 +1,18 @@
+PC-1. Prime number (input N > 1)
+  d <- 2
+  WHILE d <= N DIV d
+      IF N MOD d = 0 THEN OUTPUT "Not Prime" AND STOP
+      d <- d + 1
+  OUTPUT "Prime"
+A composite number has at least one factor at most sqrt(N).
+61 -> Prime; 8 -> Not Prime.
+
+PC-2. Reverse the digits
+  sign <- -1 if N < 0, otherwise 1
+  remaining <- ABS(N)
+  result <- 0
+  WHILE remaining > 0
+      result <- 10 * result + remaining MOD 10
+      remaining <- remaining DIV 10
+  OUTPUT sign * result
+Use mathematical integers. 1234 -> 4321; 806 -> 608; -120 -> -21; 0 -> 0.
